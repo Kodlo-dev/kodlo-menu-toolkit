@@ -1,0 +1,697 @@
+/* Kodlo Menu Toolkit is intentionally scoped to the classic Menus screen. */
+
+#nav-menu-footer .major-publishing-actions {
+	flex-wrap: wrap;
+}
+
+.kodlo-menu-toolkit-header-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin-left: auto;
+}
+
+.nav-menus-php .major-publishing-actions > .kodlo-menu-toolkit-header-actions:last-child {
+	margin-right: 0;
+}
+
+.nav-menus-php .major-publishing-actions > .kodlo-menu-toolkit-header-actions > * {
+	margin: 0;
+}
+
+.kodlo-menu-toolkit-mobile-icon {
+	display: none;
+}
+
+.menu-item-actions.kodlo-menu-toolkit-native-action-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+}
+
+.menu-item-actions.kodlo-menu-toolkit-native-action-row > .link-to-original {
+	box-sizing: border-box;
+	flex: 0 0 100%;
+}
+
+.menu-item-actions.kodlo-menu-toolkit-native-action-row > .meta-sep {
+	margin: 0 4px;
+}
+
+.menu-item-actions > .kodlo-menu-toolkit-item-actions {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: flex-end;
+	margin-left: auto;
+	white-space: nowrap;
+}
+
+.menu-item-actions > .kodlo-menu-toolkit-item-actions > .meta-sep {
+	margin: 0 4px;
+}
+
+.menu-item-actions > .kodlo-menu-toolkit-item-actions[hidden] {
+	display: none;
+}
+
+.kodlo-menu-toolkit-item-actions .button-link {
+	display: inline;
+	min-height: 0;
+	padding: 0;
+	line-height: inherit;
+	vertical-align: baseline;
+}
+
+.kodlo-menu-toolkit-item-actions .dashicons {
+	width: 16px;
+	height: 16px;
+	margin: 2px 3px 0 0;
+	font-size: 16px;
+	line-height: 16px;
+}
+
+.kodlo-menu-toolkit-marker {
+	position: relative;
+	list-style: none;
+}
+
+.kodlo-menu-toolkit-marker .menu-item-handle {
+	overflow: visible;
+}
+
+.kodlo-menu-toolkit-marker .menu-item-handle {
+	border-style: dashed;
+	border-color: #8c8f94;
+	background: #fff;
+	color: #50575e;
+	cursor: move;
+}
+
+.kodlo-menu-toolkit-marker .item-title > .dashicons {
+	margin: 1px 7px 0 0;
+	color: #646970;
+}
+
+.kodlo-menu-toolkit-marker-help {
+	display: inline-flex;
+	align-items: center;
+	margin-left: 4px;
+	vertical-align: middle;
+}
+
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-help-button,
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-help-button:hover,
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-help-button:focus,
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-help-button:active {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 20px;
+	padding: 0;
+	color: #646970;
+	line-height: 1;
+	text-decoration: none;
+}
+
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-help-button:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+	box-shadow: none;
+}
+
+.kodlo-menu-toolkit-marker-help-button .dashicons {
+	width: 16px;
+	height: 16px;
+	margin: 0;
+	font-size: 16px;
+	line-height: 16px;
+}
+
+.kodlo-menu-toolkit-marker-tooltip {
+	position: absolute;
+	z-index: 100001;
+	top: calc(100% + 6px);
+	left: 12px;
+	right: 12px;
+	display: block;
+	padding: 9px 11px;
+	border-radius: 2px;
+	background-color: #1d2327;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+	color: #fff;
+	opacity: 1;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 1.5;
+	text-align: left;
+	white-space: normal;
+}
+
+.kodlo-menu-toolkit-marker-tooltip[hidden] {
+	display: none;
+}
+
+.kodlo-menu-toolkit-marker.is-help-visible {
+	z-index: 100000;
+	isolation: isolate;
+}
+
+.kodlo-menu-toolkit-marker.is-help-visible .menu-item-bar {
+	position: relative;
+	z-index: 100000;
+}
+
+.kodlo-menu-toolkit-marker-controls {
+	top: 50%;
+	right: 8px;
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	margin: 0;
+	transform: translateY(-50%);
+}
+
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-move {
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 26px;
+	width: 26px;
+	min-height: 26px;
+	height: 26px;
+	padding: 0;
+	border-radius: 2px;
+	color: #646970;
+	line-height: 1;
+	text-decoration: none;
+}
+
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-move .dashicons {
+	display: block;
+	width: 20px;
+	height: 20px;
+	margin: 0;
+	font-size: 20px;
+	line-height: 20px;
+	color: #646970;
+}
+
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-move:hover,
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-move:focus,
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-move:active {
+	color: #646970;
+	background: #fff;
+	text-decoration: none;
+}
+
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-marker-move:focus,
+.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-item-actions .button-link:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+	box-shadow: none;
+}
+
+.kodlo-menu-toolkit-marker.is-dragging .menu-item-handle,
+.kodlo-menu-toolkit-marker.kodlo-menu-toolkit-highlight .menu-item-handle {
+	border-color: #2271b1;
+	background: #f0f6fc;
+}
+
+.menu-item.kodlo-menu-toolkit-highlight > .menu-item-bar .menu-item-handle,
+.menu-item.kodlo-menu-toolkit-converted > .menu-item-bar .menu-item-handle {
+	box-shadow: inset 4px 0 0 #2271b1;
+}
+
+.menu-item.kodlo-menu-toolkit-error > .menu-item-bar .menu-item-handle {
+	box-shadow: inset 4px 0 0 #d63638;
+}
+
+.kodlo-menu-toolkit-bulk-actions {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-left: 0;
+	vertical-align: top;
+}
+
+.kodlo-menu-toolkit-bulk-action-row {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	vertical-align: top;
+}
+
+#nav-menu-bulk-actions-bottom .menu-items-delete {
+	margin-right: 0;
+}
+
+.kodlo-menu-toolkit-bulk-actions[hidden] {
+	display: none;
+}
+
+.kodlo-menu-toolkit-bulk-actions .button-link {
+	font-size: inherit;
+	line-height: 2.1em;
+	text-decoration: underline;
+}
+
+.kodlo-menu-toolkit-import-modes legend {
+	font-weight: 600;
+}
+
+.kodlo-menu-toolkit-import-file-picker {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-top: 6px;
+}
+
+.kodlo-menu-toolkit-import-file-name {
+	min-width: 0;
+	overflow: hidden;
+	color: #50575e;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kodlo-menu-toolkit-import-modes {
+	margin: 16px 0 8px;
+	padding: 0;
+	border: 0;
+}
+
+.kodlo-menu-toolkit-import-modes label {
+	display: block;
+	margin-top: 8px;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-confirmation .notice.inline {
+	margin: 12px 0;
+	padding: 8px 12px;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-items {
+	margin: 16px 0 0;
+	border-top: 1px solid #c3c4c7;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-items > li {
+	margin: 0;
+	padding: 14px 0;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-item-header {
+	display: flex;
+	align-items: baseline;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-item-title {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-status {
+	margin-left: auto;
+	padding: 2px 6px;
+	border: 1px solid #c3c4c7;
+	background: #f6f7f7;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.4;
+	white-space: nowrap;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-flow {
+	border-top: 1px solid #dcdcde;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-url-row {
+	display: grid;
+	grid-template-columns: 120px minmax(0, 1fr);
+}
+
+.kodlo-menu-toolkit-bulk-redirect-url-row + .kodlo-menu-toolkit-bulk-redirect-url-row {
+	border-top: 1px solid #dcdcde;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-url-label,
+.kodlo-menu-toolkit-bulk-redirect-url-row > dd {
+	margin: 0;
+	padding: 7px 10px;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-url-label {
+	border-right: 1px solid #dcdcde;
+	font-weight: 600;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-url-row > dd {
+	min-width: 0;
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+.kodlo-menu-toolkit-bulk-redirect-url-row > dd a {
+	display: block;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.kodlo-menu-toolkit-dialog {
+	display: flex;
+	flex-direction: column;
+	max-height: min(480px, calc(100vh - 40px));
+}
+
+.kodlo-menu-toolkit-dialog .ui-dialog-titlebar,
+.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane {
+	flex: 0 0 auto;
+}
+
+.kodlo-menu-toolkit-dialog .ui-dialog-content {
+	flex: 1 1 auto;
+	min-height: 0;
+	max-height: none !important;
+	overflow-y: auto;
+	overflow-x: hidden;
+}
+
+.kodlo-menu-toolkit-dialog .ui-dialog-titlebar {
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+.kodlo-menu-toolkit-dialog .ui-dialog-titlebar-close {
+	top: 8px;
+}
+
+.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
+	float: none;
+	margin-left: auto;
+}
+
+.kodlo-menu-toolkit-dialog-progress {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+	color: #50575e;
+}
+
+.kodlo-menu-toolkit-dialog-progress[hidden] {
+	display: none;
+}
+
+.kodlo-menu-toolkit-dialog-progress .spinner {
+	float: none;
+	margin: 0;
+}
+
+.kodlo-menu-toolkit-bulk-progress-dialog-content {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 96px;
+	color: #50575e;
+}
+
+.kodlo-menu-toolkit-bulk-progress-dialog-content .spinner {
+	float: none;
+	margin: 0;
+}
+
+.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane .ui-button {
+	margin-left: 6px;
+}
+
+.kodlo-menu-toolkit-overwrite-confirmation .notice.inline {
+	margin: 0;
+	padding: 8px 12px;
+}
+
+.kodlo-menu-toolkit-redirect-confirmation .notice.inline {
+	margin: 16px 0 0;
+	padding: 8px 12px;
+}
+
+.kodlo-menu-toolkit-redirect-details {
+	display: grid;
+	grid-template-columns: max-content minmax(0, 1fr);
+	gap: 6px 12px;
+	margin: 16px 0 0;
+}
+
+.kodlo-menu-toolkit-redirect-details dt {
+	font-weight: 600;
+}
+
+.kodlo-menu-toolkit-redirect-details dd {
+	min-width: 0;
+	margin: 0;
+	word-break: break-word;
+}
+
+.kodlo-menu-toolkit-dialog-error {
+	margin: 0 0 12px;
+	padding: 8px 12px;
+}
+
+.kodlo-menu-toolkit-dialog .kodlo-menu-toolkit-destructive {
+	background: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.kodlo-menu-toolkit-dialog .kodlo-menu-toolkit-destructive:hover,
+.kodlo-menu-toolkit-dialog .kodlo-menu-toolkit-destructive:focus {
+	background: #8a2424;
+	border-color: #8a2424;
+}
+
+@media screen and (max-width: 782px) {
+	.kodlo-menu-toolkit-dialog {
+		max-height: calc(100vh - 20px);
+	}
+
+	.kodlo-menu-toolkit-marker-controls {
+		right: 5px;
+	}
+
+	.kodlo-menu-toolkit-marker-move {
+		min-width: 36px;
+		width: 36px;
+		min-height: 36px;
+		height: 36px;
+	}
+
+	.kodlo-menu-toolkit-bulk-redirect-item-header {
+		align-items: flex-start;
+	}
+
+}
+
+@media screen and (max-width: 550px) {
+	#nav-menu-footer .major-publishing-actions {
+		flex-wrap: nowrap;
+	}
+
+	#nav-menu-bulk-actions-bottom {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 6px;
+	}
+
+	#nav-menu-bulk-actions-bottom > .bulk-select-button,
+	#nav-menu-bulk-actions-bottom .menu-items-delete {
+		flex: 0 0 auto;
+		margin: 0;
+		white-space: nowrap;
+	}
+
+	#nav-menu-bulk-actions-bottom > #pending-menu-items-to-delete {
+		flex: 0 0 100%;
+	}
+
+	.kodlo-menu-toolkit-bulk-action-row {
+		display: contents;
+	}
+
+	.kodlo-menu-toolkit-bulk-actions {
+		display: flex;
+		flex: 1 1 0;
+		flex-direction: row;
+		flex-wrap: nowrap;
+		gap: 6px;
+		min-width: 0;
+		margin: 0;
+	}
+
+	.kodlo-menu-toolkit-bulk-actions .button-link {
+		flex: 0 1 auto;
+		min-width: 0;
+		min-height: 0;
+		padding: 0;
+		overflow: hidden;
+		border: 0;
+		background: transparent;
+		font-size: inherit;
+		line-height: 2.1em;
+		text-align: left;
+		text-decoration: underline;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.kodlo-menu-toolkit-bulk-actions .kodlo-menu-toolkit-action-label {
+		display: block;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.kodlo-menu-toolkit-header-actions {
+		flex: 0 0 auto;
+		justify-content: flex-end;
+	}
+
+	.nav-menus-php .major-publishing-actions > .kodlo-menu-toolkit-header-actions > * {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 36px;
+		min-width: 36px;
+		height: 36px;
+		padding: 0;
+		color: #646970;
+	}
+
+	.kodlo-menu-toolkit-mobile-icon {
+		display: inline-block;
+		width: 20px;
+		height: 20px;
+		font-size: 20px;
+		line-height: 1;
+	}
+
+	.kodlo-menu-toolkit-header-actions .kodlo-menu-toolkit-mobile-icon {
+		color: #646970;
+	}
+
+	.kodlo-menu-toolkit-header-actions .kodlo-menu-toolkit-action-label,
+	.kodlo-menu-toolkit-item-actions .kodlo-menu-toolkit-action-label {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+
+	.menu-item-actions > .kodlo-menu-toolkit-item-actions {
+		flex-wrap: nowrap;
+		align-items: center;
+		gap: 2px;
+	}
+
+	.menu-item-actions > .kodlo-menu-toolkit-item-actions > .meta-sep {
+		display: none;
+	}
+
+	.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-item-actions .button-link {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 30px;
+		min-width: 30px;
+		height: 30px;
+		padding: 0;
+		color: #646970;
+		text-decoration: none;
+	}
+
+	.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-item-actions .kodlo-menu-toolkit-mobile-icon {
+		width: 18px;
+		height: 18px;
+		margin: 0;
+		font-size: 18px;
+		line-height: 1;
+	}
+
+	.kodlo-menu-toolkit-dialog {
+		box-sizing: border-box;
+		width: calc(100vw - 20px) !important;
+		max-width: calc(100vw - 20px) !important;
+	}
+
+	.kodlo-menu-toolkit-dialog .ui-dialog-content,
+	.kodlo-menu-toolkit-dialog .ui-dialog-titlebar,
+	.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane {
+		box-sizing: border-box;
+		max-width: 100%;
+	}
+
+	.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane,
+	.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane .ui-dialog-buttonset {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: flex-end;
+		min-width: 0;
+	}
+
+	.kodlo-menu-toolkit-dialog .ui-dialog-buttonpane .ui-button {
+		max-width: 100%;
+		white-space: normal;
+	}
+
+	.kodlo-menu-toolkit-redirect-details {
+		grid-template-columns: minmax(90px, max-content) minmax(0, 1fr);
+	}
+
+	.kodlo-menu-toolkit-redirect-details dd,
+	.kodlo-menu-toolkit-redirect-details dd a {
+		display: block;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-item-actions .button-link:hover,
+	.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-item-actions .button-link:focus,
+	.nav-menus-php.wp-core-ui .kodlo-menu-toolkit-item-actions .button-link:active {
+		color: #646970;
+		text-decoration: none;
+	}
+}
+
+@media screen and (max-width: 380px) {
+	.kodlo-menu-toolkit-bulk-actions {
+		flex-basis: 100%;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.kodlo-menu-toolkit-marker .menu-item-handle,
+	.menu-item > .menu-item-bar .menu-item-handle {
+		transition: background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+	}
+}

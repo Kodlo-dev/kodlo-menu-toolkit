@@ -1,0 +1,313 @@
+{
+  "translation-revision-date": "2026-08-27 00:00+0300",
+  "generator": "Kodlo Menu Toolkit translation builder",
+  "source": "assets/js/kodlo-menu-toolkit-admin.js",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "lang": "de_DE",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "%1$s: %2$s (opens in a new window)": [
+        "%1$s: %2$s (wird in einem neuen Fenster geöffnet)"
+      ],
+      "%d item converted. Save the menu to keep this change.": [
+        "%d Element wurde konvertiert. Speichern Sie das Menü, um diese Änderung zu übernehmen.",
+        "%d Elemente wurden konvertiert. Speichern Sie das Menü, um diese Änderungen zu übernehmen."
+      ],
+      "%d item duplicated at the insertion point.": [
+        "%d Element wurde an der Einfügeposition dupliziert.",
+        "%d Elemente wurden an der Einfügeposition dupliziert."
+      ],
+      "%d item placed at the insertion point.": [
+        "%d Element wurde an der Einfügeposition platziert.",
+        "%d Elemente wurden an der Einfügeposition platziert."
+      ],
+      "%d item was skipped because it changed during the action.": [
+        "%d Element wurde übersprungen, weil es während der Aktion geändert wurde.",
+        "%d Elemente wurden übersprungen, weil sie während der Aktion geändert wurden."
+      ],
+      "%d selected item was not converted. Review the marked menu item for details.": [
+        "%d ausgewähltes Element wurde nicht konvertiert. Details finden Sie beim markierten Menüelement.",
+        "%d ausgewählte Elemente wurden nicht konvertiert. Details finden Sie bei den markierten Menüelementen."
+      ],
+      "Actions for selected menu items": [
+        "Aktionen für ausgewählte Menüelemente"
+      ],
+      "All listed Custom Link URLs will be replaced with canonical permalinks and bound to the matching WordPress objects.": [
+        "Die URLs aller aufgeführten individuellen Links werden durch kanonische Permalinks ersetzt und mit den passenden WordPress-Objekten verknüpft."
+      ],
+      "Are you sure you want to replace the current menu? All current menu items and plugin-specific metadata absent from the import file will be replaced.": [
+        "Möchten Sie das aktuelle Menü wirklich ersetzen? Alle aktuellen Menüelemente und pluginspezifischen Metadaten, die in der Importdatei fehlen, werden ersetzt."
+      ],
+      "Before continuing, you can download an export of the current menu as a backup.": [
+        "Bevor Sie fortfahren, können Sie einen Export des aktuellen Menüs als Backup herunterladen."
+      ],
+      "Cancel": [
+        "Abbrechen"
+      ],
+      "Canonical URL": [
+        "Kanonische URL"
+      ],
+      "Checking import file…": [
+        "Importdatei wird geprüft…"
+      ],
+      "Checking redirects for %d unresolved link…": [
+        "Weiterleitungen für %d nicht aufgelösten Link werden geprüft…",
+        "Weiterleitungen für %d nicht aufgelöste Links werden geprüft…"
+      ],
+      "Choose a JSON file to import.": [
+        "Wählen Sie eine JSON-Datei zum Importieren aus."
+      ],
+      "Choose a portable menu JSON file and how it should be imported.": [
+        "Wählen Sie eine portable Menü-JSON-Datei und die gewünschte Importart."
+      ],
+      "Choose whether to create a new menu or replace the current menu. Replacement requires confirmation and offers a backup download.": [
+        "Wählen Sie, ob ein neues Menü erstellt oder das aktuelle Menü ersetzt werden soll. Das Ersetzen erfordert eine Bestätigung und bietet einen Backup-Download an."
+      ],
+      "Close": [
+        "Schließen"
+      ],
+      "Convert eligible selected Custom Links to matching WordPress objects.": [
+        "Geeignete ausgewählte individuelle Links in passende WordPress-Objekte konvertieren."
+      ],
+      "Convert eligible selected WordPress objects to independent Custom Links.": [
+        "Geeignete ausgewählte WordPress-Objekte in unabhängige individuelle Links konvertieren."
+      ],
+      "Convert this Custom Link to a WordPress object.": [
+        "Diesen individuellen Link in ein WordPress-Objekt konvertieren."
+      ],
+      "Convert this WordPress object to a Custom Link.": [
+        "Dieses WordPress-Objekt in einen individuellen Link konvertieren."
+      ],
+      "Converted to a Custom Link. Save the menu to keep this change.": [
+        "In einen individuellen Link konvertiert. Speichern Sie das Menü, um diese Änderung zu übernehmen."
+      ],
+      "Converted to a WordPress object. Save the menu to keep this change.": [
+        "In ein WordPress-Objekt konvertiert. Speichern Sie das Menü, um diese Änderung zu übernehmen."
+      ],
+      "Detach": [
+        "Trennen"
+      ],
+      "Detach Selected Items": [
+        "Ausgewählte Elemente trennen"
+      ],
+      "Download backup": [
+        "Backup herunterladen"
+      ],
+      "Duplicate": [
+        "Duplizieren"
+      ],
+      "Duplicate this item and all of its child items.": [
+        "Dieses Element und alle untergeordneten Elemente duplizieren."
+      ],
+      "Duplicate this item.": [
+        "Dieses Element duplizieren."
+      ],
+      "Export": [
+        "Exportieren"
+      ],
+      "External URLs remain Custom Links.": [
+        "Externe URLs bleiben individuelle Links."
+      ],
+      "How Insert here works": [
+        "So funktioniert „Hier einfügen“"
+      ],
+      "Import": [
+        "Importieren"
+      ],
+      "Import as new menu": [
+        "Als neues Menü importieren"
+      ],
+      "Import menu": [
+        "Menü importieren"
+      ],
+      "Import mode": [
+        "Importmodus"
+      ],
+      "Importing menu…": [
+        "Menü wird importiert…"
+      ],
+      "Insert here": [
+        "Hier einfügen"
+      ],
+      "Insertion point at level %d.": [
+        "Einfügeposition auf Ebene %d."
+      ],
+      "Insertion point at the top level.": [
+        "Einfügeposition auf der obersten Ebene."
+      ],
+      "Insertion point moved after “%s”.": [
+        "Die Einfügeposition wurde hinter „%s“ verschoben."
+      ],
+      "Menu actions": [
+        "Menüaktionen"
+      ],
+      "Menu item #%d": [
+        "Menüelement Nr. %d"
+      ],
+      "Menu items selected for this action:": [
+        "Für diese Aktion ausgewählte Menüelemente:"
+      ],
+      "More than one matching WordPress object was found.": [
+        "Es wurde mehr als ein passendes WordPress-Objekt gefunden."
+      ],
+      "Move insertion point": [
+        "Einfügeposition verschieben"
+      ],
+      "Move insertion point down": [
+        "Einfügeposition nach unten verschieben"
+      ],
+      "Move insertion point in one level": [
+        "Einfügeposition eine Ebene einrücken"
+      ],
+      "Move insertion point out one level": [
+        "Einfügeposition eine Ebene ausrücken"
+      ],
+      "Move insertion point up": [
+        "Einfügeposition nach oben verschieben"
+      ],
+      "New menu items are added immediately before this marker. Use an existing item's Insert here action, drag the marker, or use the arrow buttons to choose the position. If the marker is a sub item, new items are added at that submenu level.": [
+        "Neue Menüelemente werden unmittelbar vor dieser Markierung eingefügt. Verwenden Sie bei einem vorhandenen Element die Aktion „Hier einfügen“, ziehen Sie die Markierung oder nutzen Sie die Pfeiltasten, um die Position zu wählen. Ist die Markierung ein Unterelement, werden neue Elemente auf dieser Untermenüebene eingefügt."
+      ],
+      "No conversion result was returned.": [
+        "Es wurde kein Konvertierungsergebnis zurückgegeben."
+      ],
+      "No file selected": [
+        "Keine Datei ausgewählt"
+      ],
+      "No matching WordPress object was found.": [
+        "Es wurde kein passendes WordPress-Objekt gefunden."
+      ],
+      "Original URL": [
+        "Ursprüngliche URL"
+      ],
+      "Overwrite current menu": [
+        "Aktuelles Menü überschreiben"
+      ],
+      "Redirect status": [
+        "Weiterleitungsstatus"
+      ],
+      "Replace current menu?": [
+        "Aktuelles Menü ersetzen?"
+      ],
+      "Replace menu": [
+        "Menü ersetzen"
+      ],
+      "Resolve": [
+        "Zuordnen"
+      ],
+      "Resolve link": [
+        "Link auflösen"
+      ],
+      "Resolve redirected link?": [
+        "Weitergeleiteten Link auflösen?"
+      ],
+      "Resolve redirected links": [
+        "Weitergeleitete Links auflösen"
+      ],
+      "Resolve redirected links?": [
+        "Weitergeleitete Links auflösen?"
+      ],
+      "Resolve Selected Items": [
+        "Ausgewählte Elemente zuordnen"
+      ],
+      "Resolve was cancelled. %d menu item was not changed. You can run Resolve again.": [
+        "Die Zuordnung wurde abgebrochen. %d Menüelement wurde nicht geändert. Sie können „Zuordnen“ erneut ausführen.",
+        "Die Zuordnung wurde abgebrochen. %d Menüelemente wurden nicht geändert. Sie können „Zuordnen“ erneut ausführen."
+      ],
+      "Resolve was cancelled. This menu item was not changed. You can run Resolve again.": [
+        "Die Zuordnung wurde abgebrochen. Dieses Menüelement wurde nicht geändert. Sie können „Zuordnen“ erneut ausführen."
+      ],
+      "Resolving will replace the Custom Link URL with the canonical permalink and bind this menu item to the matching WordPress object.": [
+        "Beim Auflösen wird die URL des individuellen Links durch den kanonischen Permalink ersetzt und dieser Menüeintrag mit dem passenden WordPress-Objekt verknüpft."
+      ],
+      "Select a saved menu to enable overwrite. Importing as a new menu is available now.": [
+        "Wählen Sie ein gespeichertes Menü, um das Überschreiben zu aktivieren. Der Import als neues Menü ist bereits verfügbar."
+      ],
+      "Select at least one real menu item first.": [
+        "Wählen Sie zuerst mindestens ein echtes Menüelement aus."
+      ],
+      "Select File": [
+        "Datei auswählen"
+      ],
+      "sub item": [
+        "Unterelement"
+      ],
+      "The conversion could not be evaluated.": [
+        "Die Konvertierung konnte nicht ausgewertet werden."
+      ],
+      "The conversion could not be prepared.": [
+        "Die Konvertierung konnte nicht vorbereitet werden."
+      ],
+      "The duplicate could not be created.": [
+        "Das Duplikat konnte nicht erstellt werden."
+      ],
+      "The duplicate response did not contain menu items.": [
+        "Die Duplikatantwort enthielt keine Menüelemente."
+      ],
+      "The following links do not match directly, but their internal redirect destinations match WordPress objects. Confirm once to resolve all listed items.": [
+        "Die folgenden Links stimmen nicht direkt überein, ihre internen Weiterleitungsziele entsprechen jedoch WordPress-Objekten. Bestätigen Sie einmal, um alle aufgeführten Elemente aufzulösen."
+      ],
+      "The import could not be applied.": [
+        "Der Import konnte nicht angewendet werden."
+      ],
+      "The import file could not be validated.": [
+        "Die Importdatei konnte nicht validiert werden."
+      ],
+      "The menu could not be duplicated.": [
+        "Das Menü konnte nicht dupliziert werden."
+      ],
+      "The redirect destination could not be checked.": [
+        "Das Weiterleitungsziel konnte nicht geprüft werden."
+      ],
+      "The redirect destination does not match a WordPress object.": [
+        "Das Weiterleitungsziel entspricht keinem WordPress-Objekt."
+      ],
+      "The redirect destination is not publicly available.": [
+        "Das Weiterleitungsziel ist nicht öffentlich verfügbar."
+      ],
+      "The redirect destination matches more than one WordPress object.": [
+        "Das Weiterleitungsziel entspricht mehr als einem WordPress-Objekt."
+      ],
+      "The redirect leaves this WordPress site and was not followed.": [
+        "Die Weiterleitung verlässt diese WordPress-Website und wurde nicht verfolgt."
+      ],
+      "The redirect response did not provide a destination.": [
+        "Die Weiterleitungsantwort enthält kein Ziel."
+      ],
+      "The URL contains a redirect loop.": [
+        "Die URL enthält eine Weiterleitungsschleife."
+      ],
+      "The URL has a meaningful query or fragment and was not converted.": [
+        "Die URL enthält eine relevante Abfrage oder ein Fragment und wurde nicht konvertiert."
+      ],
+      "The URL redirects too many times.": [
+        "Die URL wird zu oft weitergeleitet."
+      ],
+      "This Custom Link does not directly match a WordPress object, but its redirect destination does.": [
+        "Dieser individuelle Link stimmt nicht direkt mit einem WordPress-Objekt überein, sein Weiterleitungsziel jedoch schon."
+      ],
+      "This item changed before the redirected link was confirmed.": [
+        "Dieser Eintrag wurde geändert, bevor der weitergeleitete Link bestätigt wurde."
+      ],
+      "This item changed during the action and was not converted.": [
+        "Dieses Element wurde während der Aktion geändert und deshalb nicht konvertiert."
+      ],
+      "This item is not applicable to that conversion.": [
+        "Dieses Element ist für diese Konvertierung nicht geeignet."
+      ],
+      "This item type is not supported for conversion.": [
+        "Dieser Elementtyp wird für die Konvertierung nicht unterstützt."
+      ],
+      "This item was left unchanged.": [
+        "Dieses Element wurde nicht geändert."
+      ],
+      "URL": [
+        "URL"
+      ]
+    }
+  }
+}

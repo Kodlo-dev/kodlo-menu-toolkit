@@ -1,0 +1,327 @@
+{
+  "translation-revision-date": "2026-08-27 00:00+0300",
+  "generator": "Kodlo Menu Toolkit translation builder",
+  "source": "assets/js/kodlo-menu-toolkit-admin.js",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "lang": "uk",
+        "plural-forms": "nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14) ? 2 : 3);"
+      },
+      "%1$s: %2$s (opens in a new window)": [
+        "%1$s: %2$s (відкриється в новому вікні)"
+      ],
+      "%d item converted. Save the menu to keep this change.": [
+        "%d пункт перетворено. Збережіть меню, щоб застосувати цю зміну.",
+        "%d пункти перетворено. Збережіть меню, щоб застосувати ці зміни.",
+        "%d пунктів перетворено. Збережіть меню, щоб застосувати ці зміни.",
+        "%d пункта перетворено. Збережіть меню, щоб застосувати ці зміни."
+      ],
+      "%d item duplicated at the insertion point.": [
+        "%d пункт продубльовано в точці вставлення.",
+        "%d пункти продубльовано в точці вставлення.",
+        "%d пунктів продубльовано в точці вставлення.",
+        "%d пункта продубльовано в точці вставлення."
+      ],
+      "%d item placed at the insertion point.": [
+        "%d пункт розміщено в точці вставлення.",
+        "%d пункти розміщено в точці вставлення.",
+        "%d пунктів розміщено в точці вставлення.",
+        "%d пункта розміщено в точці вставлення."
+      ],
+      "%d item was skipped because it changed during the action.": [
+        "%d пункт пропущено, оскільки він змінився під час дії.",
+        "%d пункти пропущено, оскільки вони змінилися під час дії.",
+        "%d пунктів пропущено, оскільки вони змінилися під час дії.",
+        "%d пункта пропущено, оскільки вони змінилися під час дії."
+      ],
+      "%d selected item was not converted. Review the marked menu item for details.": [
+        "%d вибраний пункт не перетворено. Перегляньте позначений пункт меню, щоб дізнатися подробиці.",
+        "%d вибрані пункти не перетворено. Перегляньте позначені пункти меню, щоб дізнатися подробиці.",
+        "%d вибраних пунктів не перетворено. Перегляньте позначені пункти меню, щоб дізнатися подробиці.",
+        "%d вибраного пункта не перетворено. Перегляньте позначені пункти меню, щоб дізнатися подробиці."
+      ],
+      "Actions for selected menu items": [
+        "Дії для вибраних пунктів меню"
+      ],
+      "All listed Custom Link URLs will be replaced with canonical permalinks and bound to the matching WordPress objects.": [
+        "URL-адреси всіх указаних власних посилань буде замінено канонічними постійними посиланнями та прив’язано до відповідних об’єктів WordPress."
+      ],
+      "Are you sure you want to replace the current menu? All current menu items and plugin-specific metadata absent from the import file will be replaced.": [
+        "Ви впевнені, що хочете замінити поточне меню? Усі поточні пункти меню та відсутні у файлі імпорту метадані інших плагінів буде замінено."
+      ],
+      "Before continuing, you can download an export of the current menu as a backup.": [
+        "Перед продовженням ви можете завантажити експорт поточного меню як бекап."
+      ],
+      "Cancel": [
+        "Скасувати"
+      ],
+      "Canonical URL": [
+        "Канонічна URL-адреса"
+      ],
+      "Checking import file…": [
+        "Перевіряємо файл імпорту…"
+      ],
+      "Checking redirects for %d unresolved link…": [
+        "Перевіряємо перенаправлення для %d невирішеного посилання…",
+        "Перевіряємо перенаправлення для %d невирішених посилань…",
+        "Перевіряємо перенаправлення для %d невирішених посилань…",
+        "Перевіряємо перенаправлення для %d невирішеного посилання…"
+      ],
+      "Choose a JSON file to import.": [
+        "Виберіть JSON-файл для імпорту."
+      ],
+      "Choose a portable menu JSON file and how it should be imported.": [
+        "Виберіть переносний JSON-файл меню та спосіб його імпорту."
+      ],
+      "Choose whether to create a new menu or replace the current menu. Replacement requires confirmation and offers a backup download.": [
+        "Виберіть створення нового меню або заміну поточного. Заміна потребує підтвердження та пропонує завантаження бекапу."
+      ],
+      "Close": [
+        "Закрити"
+      ],
+      "Convert eligible selected Custom Links to matching WordPress objects.": [
+        "Перетворити придатні вибрані власні посилання на відповідні об’єкти WordPress."
+      ],
+      "Convert eligible selected WordPress objects to independent Custom Links.": [
+        "Перетворити придатні вибрані об’єкти WordPress на незалежні власні посилання."
+      ],
+      "Convert this Custom Link to a WordPress object.": [
+        "Перетворити це власне посилання на об’єкт WordPress."
+      ],
+      "Convert this WordPress object to a Custom Link.": [
+        "Перетворити цей об’єкт WordPress на власне посилання."
+      ],
+      "Converted to a Custom Link. Save the menu to keep this change.": [
+        "Перетворено на власне посилання. Збережіть меню, щоб застосувати цю зміну."
+      ],
+      "Converted to a WordPress object. Save the menu to keep this change.": [
+        "Перетворено на об’єкт WordPress. Збережіть меню, щоб застосувати цю зміну."
+      ],
+      "Detach": [
+        "Від’єднати"
+      ],
+      "Detach Selected Items": [
+        "Від’єднати вибрані пункти"
+      ],
+      "Download backup": [
+        "Завантажити бекап"
+      ],
+      "Duplicate": [
+        "Дублювати"
+      ],
+      "Duplicate this item and all of its child items.": [
+        "Дублювати цей пункт разом з усіма дочірніми пунктами."
+      ],
+      "Duplicate this item.": [
+        "Дублювати цей пункт."
+      ],
+      "Export": [
+        "Експорт"
+      ],
+      "External URLs remain Custom Links.": [
+        "Зовнішні URL залишаться власними посиланнями."
+      ],
+      "How Insert here works": [
+        "Як працює «Вставляти тут»"
+      ],
+      "Import": [
+        "Імпорт"
+      ],
+      "Import as new menu": [
+        "Імпортувати як нове меню"
+      ],
+      "Import menu": [
+        "Імпорт меню"
+      ],
+      "Import mode": [
+        "Режим імпорту"
+      ],
+      "Importing menu…": [
+        "Імпортуємо меню…"
+      ],
+      "Insert here": [
+        "Вставляти тут"
+      ],
+      "Insertion point at level %d.": [
+        "Точка вставлення на рівні %d."
+      ],
+      "Insertion point at the top level.": [
+        "Точка вставлення на верхньому рівні."
+      ],
+      "Insertion point moved after “%s”.": [
+        "Точку вставлення переміщено після «%s»."
+      ],
+      "Menu actions": [
+        "Дії меню"
+      ],
+      "Menu item #%d": [
+        "Пункт меню №%d"
+      ],
+      "Menu items selected for this action:": [
+        "Пункти меню, вибрані для цієї дії:"
+      ],
+      "More than one matching WordPress object was found.": [
+        "Знайдено кілька відповідних об’єктів WordPress."
+      ],
+      "Move insertion point": [
+        "Перемістити точку вставлення"
+      ],
+      "Move insertion point down": [
+        "Перемістити точку вставлення вниз"
+      ],
+      "Move insertion point in one level": [
+        "Перемістити точку вставлення на один рівень глибше"
+      ],
+      "Move insertion point out one level": [
+        "Перемістити точку вставлення на один рівень вище"
+      ],
+      "Move insertion point up": [
+        "Перемістити точку вставлення вгору"
+      ],
+      "New menu items are added immediately before this marker. Use an existing item's Insert here action, drag the marker, or use the arrow buttons to choose the position. If the marker is a sub item, new items are added at that submenu level.": [
+        "Нові пункти меню додаються безпосередньо перед цим маркером. Скористайтеся дією «Вставляти тут» біля наявного пункту, перетягніть маркер або використайте кнопки зі стрілками, щоб вибрати позицію. Якщо маркер є підпунктом, нові пункти додаються на цьому рівні підменю."
+      ],
+      "No conversion result was returned.": [
+        "Результат перетворення не повернуто."
+      ],
+      "No file selected": [
+        "Файл не вибрано"
+      ],
+      "No matching WordPress object was found.": [
+        "Відповідний об’єкт WordPress не знайдено."
+      ],
+      "Original URL": [
+        "Початкова URL-адреса"
+      ],
+      "Overwrite current menu": [
+        "Перезаписати поточне меню"
+      ],
+      "Redirect status": [
+        "Статус перенаправлення"
+      ],
+      "Replace current menu?": [
+        "Замінити поточне меню?"
+      ],
+      "Replace menu": [
+        "Замінити меню"
+      ],
+      "Resolve": [
+        "Зіставити"
+      ],
+      "Resolve link": [
+        "Перетворити посилання"
+      ],
+      "Resolve redirected link?": [
+        "Перетворити перенаправлене посилання?"
+      ],
+      "Resolve redirected links": [
+        "Перетворити перенаправлені посилання"
+      ],
+      "Resolve redirected links?": [
+        "Перетворити перенаправлені посилання?"
+      ],
+      "Resolve Selected Items": [
+        "Зіставити вибрані пункти"
+      ],
+      "Resolve was cancelled. %d menu item was not changed. You can run Resolve again.": [
+        "Зіставлення скасовано. %d пункт меню не змінено. Ви можете повторно запустити «Зіставити».",
+        "Зіставлення скасовано. %d пункти меню не змінено. Ви можете повторно запустити «Зіставити».",
+        "Зіставлення скасовано. %d пунктів меню не змінено. Ви можете повторно запустити «Зіставити».",
+        "Зіставлення скасовано. %d пункта меню не змінено. Ви можете повторно запустити «Зіставити»."
+      ],
+      "Resolve was cancelled. This menu item was not changed. You can run Resolve again.": [
+        "Зіставлення скасовано. Цей пункт меню не змінено. Ви можете повторно запустити «Зіставити»."
+      ],
+      "Resolving will replace the Custom Link URL with the canonical permalink and bind this menu item to the matching WordPress object.": [
+        "Перетворення замінить URL-адресу власного посилання канонічним постійним посиланням і прив’яже цей пункт меню до відповідного об’єкта WordPress."
+      ],
+      "Select a saved menu to enable overwrite. Importing as a new menu is available now.": [
+        "Виберіть збережене меню, щоб увімкнути перезапис. Імпорт як нового меню вже доступний."
+      ],
+      "Select at least one real menu item first.": [
+        "Спочатку виберіть хоча б один справжній пункт меню."
+      ],
+      "Select File": [
+        "Вибрати файл"
+      ],
+      "sub item": [
+        "дочірній пункт"
+      ],
+      "The conversion could not be evaluated.": [
+        "Не вдалося оцінити перетворення."
+      ],
+      "The conversion could not be prepared.": [
+        "Не вдалося підготувати перетворення."
+      ],
+      "The duplicate could not be created.": [
+        "Не вдалося створити дублікат."
+      ],
+      "The duplicate response did not contain menu items.": [
+        "Відповідь дублювання не містить пунктів меню."
+      ],
+      "The following links do not match directly, but their internal redirect destinations match WordPress objects. Confirm once to resolve all listed items.": [
+        "Наведені посилання не мають прямого збігу, але їхні внутрішні адреси призначення після перенаправлення відповідають об’єктам WordPress. Підтвердьте один раз, щоб перетворити всі вказані пункти."
+      ],
+      "The import could not be applied.": [
+        "Не вдалося застосувати імпорт."
+      ],
+      "The import file could not be validated.": [
+        "Не вдалося перевірити файл імпорту."
+      ],
+      "The menu could not be duplicated.": [
+        "Не вдалося дублювати меню."
+      ],
+      "The redirect destination could not be checked.": [
+        "Не вдалося перевірити адресу призначення перенаправлення."
+      ],
+      "The redirect destination does not match a WordPress object.": [
+        "Адреса призначення перенаправлення не відповідає об’єкту WordPress."
+      ],
+      "The redirect destination is not publicly available.": [
+        "Адреса призначення перенаправлення недоступна публічно."
+      ],
+      "The redirect destination matches more than one WordPress object.": [
+        "Адреса призначення перенаправлення відповідає більш ніж одному об’єкту WordPress."
+      ],
+      "The redirect leaves this WordPress site and was not followed.": [
+        "Перенаправлення виходить за межі цього сайту WordPress, тому його не було виконано."
+      ],
+      "The redirect response did not provide a destination.": [
+        "Відповідь перенаправлення не містить адреси призначення."
+      ],
+      "The URL contains a redirect loop.": [
+        "URL-адреса містить цикл перенаправлень."
+      ],
+      "The URL has a meaningful query or fragment and was not converted.": [
+        "URL містить значущі параметри або фрагмент, тому його не перетворено."
+      ],
+      "The URL redirects too many times.": [
+        "URL-адреса перенаправляє забагато разів."
+      ],
+      "This Custom Link does not directly match a WordPress object, but its redirect destination does.": [
+        "Це власне посилання не відповідає об’єкту WordPress безпосередньо, але його адреса призначення після перенаправлення відповідає."
+      ],
+      "This item changed before the redirected link was confirmed.": [
+        "Цей пункт змінився до підтвердження перенаправленого посилання."
+      ],
+      "This item changed during the action and was not converted.": [
+        "Цей пункт змінився під час дії, тому його не було перетворено."
+      ],
+      "This item is not applicable to that conversion.": [
+        "Цей пункт не підходить для такого перетворення."
+      ],
+      "This item type is not supported for conversion.": [
+        "Цей тип пункту не підтримує перетворення."
+      ],
+      "This item was left unchanged.": [
+        "Цей пункт залишено без змін."
+      ],
+      "URL": [
+        "URL"
+      ]
+    }
+  }
+}

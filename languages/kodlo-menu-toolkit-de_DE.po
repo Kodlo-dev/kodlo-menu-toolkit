@@ -1,0 +1,867 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodlo Menu Toolkit 1.1.8\n"
+"PO-Revision-Date: 2026-08-27 00:00+0300\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: kodlo-menu-toolkit\n"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1402
+msgid "%1$s: %2$s (opens in a new window)"
+msgstr "%1$s: %2$s (wird in einem neuen Fenster geöffnet)"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1365 assets/js/kodlo-menu-toolkit-admin.js:1445
+msgid "%d item converted. Save the menu to keep this change."
+msgid_plural "%d items converted. Save the menu to keep these changes."
+msgstr[0] "%d Element wurde konvertiert. Speichern Sie das Menü, um diese Änderung zu übernehmen."
+msgstr[1] "%d Elemente wurden konvertiert. Speichern Sie das Menü, um diese Änderungen zu übernehmen."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:587
+msgid "%d item duplicated at the insertion point."
+msgid_plural "%d items duplicated at the insertion point."
+msgstr[0] "%d Element wurde an der Einfügeposition dupliziert."
+msgstr[1] "%d Elemente wurden an der Einfügeposition dupliziert."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:777
+msgid "%d item placed at the insertion point."
+msgid_plural "%d items placed at the insertion point."
+msgstr[0] "%d Element wurde an der Einfügeposition platziert."
+msgstr[1] "%d Elemente wurden an der Einfügeposition platziert."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1450
+msgid "%d item was skipped because it changed during the action."
+msgid_plural "%d items were skipped because they changed during the action."
+msgstr[0] "%d Element wurde übersprungen, weil es während der Aktion geändert wurde."
+msgstr[1] "%d Elemente wurden übersprungen, weil sie während der Aktion geändert wurden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1370
+msgid "%d selected item was not converted. Review the marked menu item for details."
+msgid_plural "%d selected items were not converted. Review the marked menu items for details."
+msgstr[0] "%d ausgewähltes Element wurde nicht konvertiert. Details finden Sie beim markierten Menüelement."
+msgstr[1] "%d ausgewählte Elemente wurden nicht konvertiert. Details finden Sie bei den markierten Menüelementen."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-duplicator.php:94
+msgid "A copied menu item could not be created."
+msgstr "Ein kopiertes Menüelement konnte nicht erstellt werden."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:103
+msgid "A current menu item could not be removed, so the menu was not fully replaced."
+msgstr "Ein aktuelles Menüelement konnte nicht entfernt werden, daher wurde das Menü nicht vollständig ersetzt."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-writer.php:212
+msgid "A menu hierarchy relationship could not be created."
+msgstr "Eine Beziehung in der Menühierarchie konnte nicht erstellt werden."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:164
+msgid "A menu item changed while the import was being checked."
+msgstr "Ein Menüelement wurde während der Importprüfung geändert."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-writer.php:182
+msgid "A menu item could not be created."
+msgstr "Ein Menüelement konnte nicht erstellt werden."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-writer.php:269
+msgid "A partial imported menu item could not be removed."
+msgstr "Ein teilweise importiertes Menüelement konnte nicht entfernt werden."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-duplicator.php:175 includes/portability/class-kodlo-menu-toolkit-importer.php:345
+msgid "A partially created menu could not be removed. Manual cleanup may be required."
+msgstr "Ein teilweise erstelltes Menü konnte nicht entfernt werden. Möglicherweise ist eine manuelle Bereinigung erforderlich."
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:77
+msgid "A source menu item is missing or invalid."
+msgstr "Ein Ausgangsmenüelement fehlt oder ist ungültig."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:856
+msgid "Actions for selected menu items"
+msgstr "Aktionen für ausgewählte Menüelemente"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1281
+msgid "All listed Custom Link URLs will be replaced with canonical permalinks and bound to the matching WordPress objects."
+msgstr "Die URLs aller aufgeführten individuellen Links werden durch kanonische Permalinks ersetzt und mit den passenden WordPress-Objekten verknüpft."
+
+#: includes/portability/class-kodlo-menu-toolkit-exporter.php:125
+msgid "An export extension returned invalid data."
+msgstr "Eine Exporterweiterung hat ungültige Daten zurückgegeben."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:510
+msgid "An extension namespace is invalid."
+msgstr "Ein Erweiterungs-Namensraum ist ungültig."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:386
+msgid "An import extension failed after the menu was replaced. Restore the downloaded backup if needed."
+msgstr "Eine Importerweiterung ist nach dem Ersetzen des Menüs fehlgeschlagen. Stellen Sie das heruntergeladene Backup bei Bedarf wieder her."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:387
+msgid "An import extension failed, so imported changes were rolled back."
+msgstr "Eine Importerweiterung ist fehlgeschlagen, daher wurden die importierten Änderungen zurückgesetzt."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:369
+msgid "An import extension is no longer available. Preview the file again."
+msgstr "Eine Importerweiterung ist nicht mehr verfügbar. Zeigen Sie die Dateivorschau erneut an."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:411
+msgid "An import integration failed after the menu was replaced. Restore the downloaded backup if needed."
+msgstr "Eine Importintegration ist nach dem Ersetzen des Menüs fehlgeschlagen. Stellen Sie das heruntergeladene Backup bei Bedarf wieder her."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:412
+msgid "An import integration failed, so imported changes were rolled back."
+msgstr "Eine Importintegration ist fehlgeschlagen, daher wurden die importierten Änderungen zurückgesetzt."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-writer.php:249
+msgid "An imported menu item could not be attached to the menu."
+msgstr "Ein importiertes Menüelement konnte nicht mit dem Menü verknüpft werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1773
+msgid "Are you sure you want to replace the current menu? All current menu items and plugin-specific metadata absent from the import file will be replaced."
+msgstr "Möchten Sie das aktuelle Menü wirklich ersetzen? Alle aktuellen Menüelemente und pluginspezifischen Metadaten, die in der Importdatei fehlen, werden ersetzt."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1776
+msgid "Before continuing, you can download an export of the current menu as a backup."
+msgstr "Bevor Sie fortfahren, können Sie einen Export des aktuellen Menüs als Backup herunterladen."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1905
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1218 assets/js/kodlo-menu-toolkit-admin.js:1219 assets/js/kodlo-menu-toolkit-admin.js:1302 assets/js/kodlo-menu-toolkit-admin.js:1303
+msgid "Canonical URL"
+msgstr "Kanonische URL"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1726
+msgid "Checking import file…"
+msgstr "Importdatei wird geprüft…"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1145
+msgid "Checking redirects for %d unresolved link…"
+msgid_plural "Checking redirects for %d unresolved links…"
+msgstr[0] "Weiterleitungen für %d nicht aufgelösten Link werden geprüft…"
+msgstr[1] "Weiterleitungen für %d nicht aufgelöste Links werden geprüft…"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1711 includes/admin/class-kodlo-menu-toolkit-request-controller.php:321
+msgid "Choose a JSON file to import."
+msgstr "Wählen Sie eine JSON-Datei zum Importieren aus."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1625
+msgid "Choose a portable menu JSON file and how it should be imported."
+msgstr "Wählen Sie eine portable Menü-JSON-Datei und die gewünschte Importart."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:66
+msgid "Choose a valid import mode."
+msgstr "Wählen Sie einen gültigen Importmodus aus."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1687
+msgid "Choose whether to create a new menu or replace the current menu. Replacement requires confirmation and offers a backup download."
+msgstr "Wählen Sie, ob ein neues Menü erstellt oder das aktuelle Menü ersetzt werden soll. Das Ersetzen erfordert eine Bestätigung und bietet einen Backup-Download an."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1918
+msgid "Close"
+msgstr "Schließen"
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:202
+msgid "Confirm the language mismatch before overwriting this menu."
+msgstr "Bestätigen Sie die abweichende Sprache, bevor Sie dieses Menü überschreiben."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:860
+msgid "Convert eligible selected Custom Links to matching WordPress objects."
+msgstr "Geeignete ausgewählte individuelle Links in passende WordPress-Objekte konvertieren."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:861
+msgid "Convert eligible selected WordPress objects to independent Custom Links."
+msgstr "Geeignete ausgewählte WordPress-Objekte in unabhängige individuelle Links konvertieren."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1571 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:218
+msgid "Convert this Custom Link to a WordPress object."
+msgstr "Diesen individuellen Link in ein WordPress-Objekt konvertieren."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1572 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:225
+msgid "Convert this WordPress object to a Custom Link."
+msgstr "Dieses WordPress-Objekt in einen individuellen Link konvertieren."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1191 assets/js/kodlo-menu-toolkit-admin.js:1511
+msgid "Converted to a Custom Link. Save the menu to keep this change."
+msgstr "In einen individuellen Link konvertiert. Speichern Sie das Menü, um diese Änderung zu übernehmen."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1190 assets/js/kodlo-menu-toolkit-admin.js:1240 assets/js/kodlo-menu-toolkit-admin.js:1510
+msgid "Converted to a WordPress object. Save the menu to keep this change."
+msgstr "In ein WordPress-Objekt konvertiert. Speichern Sie das Menü, um diese Änderung zu übernehmen."
+
+#: includes/conversion/class-kodlo-menu-toolkit-conversion-service.php:209
+msgid "Custom Link"
+msgstr "Individueller Link"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1569 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:227
+msgid "Detach"
+msgstr "Trennen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:861
+msgid "Detach Selected Items"
+msgstr "Ausgewählte Elemente trennen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1782
+msgid "Download backup"
+msgstr "Backup herunterladen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:100 assets/js/kodlo-menu-toolkit-admin.js:97 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:214
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:523
+msgid "Duplicate this item and all of its child items."
+msgstr "Dieses Element und alle untergeordneten Elemente duplizieren."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:524 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:212
+msgid "Duplicate this item."
+msgstr "Dieses Element duplizieren."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-duplicator.php:212
+msgctxt "duplicated menu name"
+msgid "%1$s — Copy %2$d"
+msgstr "%1$s — Kopie %2$d"
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-duplicator.php:204
+msgctxt "duplicated menu name"
+msgid "%s — Copy"
+msgstr "%s — Kopie"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:77 assets/js/kodlo-menu-toolkit-admin.js:80
+msgid "Export"
+msgstr "Exportieren"
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:537
+msgid "Extension %s did not pass validation."
+msgstr "Die Erweiterung %s hat die Validierung nicht bestanden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1609
+msgid "External URLs remain Custom Links."
+msgstr "Externe URLs bleiben individuelle Links."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:192
+msgid "How Insert here works"
+msgstr "So funktioniert „Hier einfügen“"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:87 assets/js/kodlo-menu-toolkit-admin.js:90
+msgid "Import"
+msgstr "Importieren"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1667
+msgid "Import as new menu"
+msgstr "Als neues Menü importieren"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1693 assets/js/kodlo-menu-toolkit-admin.js:1698
+msgid "Import menu"
+msgstr "Menü importieren"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1665
+msgid "Import mode"
+msgstr "Importmodus"
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:318
+msgctxt "imported menu name"
+msgid "%1$s — Import %2$d"
+msgstr "%1$s — Import %2$d"
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:311
+msgctxt "imported menu name"
+msgid "%s — Import"
+msgstr "%s — Import"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1800
+msgid "Importing menu…"
+msgstr "Menü wird importiert…"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:183 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:209
+msgid "Insert here"
+msgstr "Hier einfügen"
+
+#: includes/admin/class-kodlo-menu-toolkit-admin-screen.php:128
+msgid "Insert here, Duplicate, and Resolve/Detach"
+msgstr "Hier einfügen, Duplizieren und Zuordnen/Trennen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:380
+msgid "Insertion point at level %d."
+msgstr "Einfügeposition auf Ebene %d."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:379
+msgid "Insertion point at the top level."
+msgstr "Einfügeposition auf der obersten Ebene."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:509
+msgid "Insertion point moved after “%s”."
+msgstr "Die Einfügeposition wurde hinter „%s“ verschoben."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:126
+msgid "Menu “%1$s” was created with %2$d item. It is not assigned to a theme location."
+msgid_plural "Menu “%1$s” was created with %2$d items. It is not assigned to a theme location."
+msgstr[0] "Das Menü „%1$s“ wurde mit %2$d Element erstellt. Es ist keinem Theme-Bereich zugewiesen."
+msgstr[1] "Das Menü „%1$s“ wurde mit %2$d Elementen erstellt. Es ist keinem Theme-Bereich zugewiesen."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:235
+msgid "Menu “%1$s” was imported with %2$d item. It is not assigned to a theme location."
+msgid_plural "Menu “%1$s” was imported with %2$d items. It is not assigned to a theme location."
+msgstr[0] "Das Menü „%1$s“ wurde mit %2$d Element importiert. Es ist keinem Theme-Bereich zugewiesen."
+msgstr[1] "Das Menü „%1$s“ wurde mit %2$d Elementen importiert. Es ist keinem Theme-Bereich zugewiesen."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:70 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:206
+msgid "Menu actions"
+msgstr "Menüaktionen"
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:134
+msgid "Menu Item"
+msgstr "Menüelement"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1381
+msgid "Menu item #%d"
+msgstr "Menüelement Nr. %d"
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:408 includes/portability/class-kodlo-menu-toolkit-validator.php:429
+msgid "Menu item %1$s has an invalid %2$s value."
+msgstr "Menüelement %1$s hat einen ungültigen Wert für %2$s."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:333
+msgid "Menu item %d contains unexpected fields."
+msgstr "Menüelement %d enthält unerwartete Felder."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:342
+msgid "Menu item %d has an invalid key."
+msgstr "Menüelement %d hat einen ungültigen Schlüssel."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:326
+msgid "Menu item %d is missing required fields."
+msgstr "Beim Menüelement %d fehlen erforderliche Felder."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:316
+msgid "Menu item %d must be an object."
+msgstr "Menüelement %d muss ein Objekt sein."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:440
+msgid "Menu item %s classes must be an array."
+msgstr "Die Klassen des Menüelements %s müssen ein Array sein."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:451
+msgid "Menu item %s contains an invalid CSS class."
+msgstr "Menüelement %s enthält eine ungültige CSS-Klasse."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:462
+msgid "Menu item %s contains duplicate CSS classes."
+msgstr "Menüelement %s enthält doppelte CSS-Klassen."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:388
+msgid "Menu item %s has an invalid diagnostic object ID."
+msgstr "Menüelement %s hat eine ungültige diagnostische Objekt-ID."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:420
+msgid "Menu item %s has an invalid link target."
+msgstr "Menüelement %s hat ein ungültiges Linkziel."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:379
+msgid "Menu item %s has an invalid object name."
+msgstr "Menüelement %s hat einen ungültigen Objektnamen."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:361
+msgid "Menu item %s has an invalid order."
+msgstr "Menüelement %s hat eine ungültige Reihenfolge."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:352
+msgid "Menu item %s has an invalid parent reference."
+msgstr "Menüelement %s hat einen ungültigen Verweis auf ein übergeordnetes Element."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:370
+msgid "Menu item %s has an unsupported type."
+msgstr "Menüelement %s hat einen nicht unterstützten Typ."
+
+#: includes/menu/class-kodlo-menu-toolkit-metadata-policy.php:86
+msgid "Menu item metadata could not be copied."
+msgstr "Die Metadaten des Menüelements konnten nicht kopiert werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:851
+msgid "Menu items selected for this action:"
+msgstr "Für diese Aktion ausgewählte Menüelemente:"
+
+#: includes/menu/class-kodlo-menu-toolkit-metadata-policy.php:141
+msgid "Menu metadata could not be copied."
+msgstr "Die Menümetadaten konnten nicht kopiert werden."
+
+#: includes/admin/class-kodlo-menu-toolkit-admin-screen.php:101
+msgid "Menus"
+msgstr "Menüs"
+
+#: includes/admin/class-kodlo-menu-toolkit-admin-screen.php:80
+msgid "More information about Kodlo Menu Toolkit"
+msgstr "Weitere Informationen über Kodlo Menu Toolkit"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1611
+msgid "More than one matching WordPress object was found."
+msgstr "Es wurde mehr als ein passendes WordPress-Objekt gefunden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:216
+msgid "Move insertion point"
+msgstr "Einfügeposition verschieben"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:220
+msgid "Move insertion point down"
+msgstr "Einfügeposition nach unten verschieben"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:222
+msgid "Move insertion point in one level"
+msgstr "Einfügeposition eine Ebene einrücken"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:221
+msgid "Move insertion point out one level"
+msgstr "Einfügeposition eine Ebene ausrücken"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:219
+msgid "Move insertion point up"
+msgstr "Einfügeposition nach oben verschieben"
+
+#: includes/admin/class-kodlo-menu-toolkit-admin-screen.php:207
+msgid "Move the insertion point after this item."
+msgstr "Die Einfügeposition hinter dieses Element verschieben."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:203
+msgid "New menu items are added immediately before this marker. Use an existing item's Insert here action, drag the marker, or use the arrow buttons to choose the position. If the marker is a sub item, new items are added at that submenu level."
+msgstr "Neue Menüelemente werden unmittelbar vor dieser Markierung eingefügt. Verwenden Sie bei einem vorhandenen Element die Aktion „Hier einfügen“, ziehen Sie die Markierung oder nutzen Sie die Pfeiltasten, um die Position zu wählen. Ist die Markierung ein Unterelement, werden neue Elemente auf dieser Untermenüebene eingefügt."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1589
+msgid "No conversion result was returned."
+msgstr "Es wurde kein Konvertierungsergebnis zurückgegeben."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1646 assets/js/kodlo-menu-toolkit-admin.js:1654
+msgid "No file selected"
+msgstr "Keine Datei ausgewählt"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1610
+msgid "No matching WordPress object was found."
+msgstr "Es wurde kein passendes WordPress-Objekt gefunden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1214 assets/js/kodlo-menu-toolkit-admin.js:1215 assets/js/kodlo-menu-toolkit-admin.js:1298 assets/js/kodlo-menu-toolkit-admin.js:1299
+msgid "Original URL"
+msgstr "Ursprüngliche URL"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1668
+msgid "Overwrite current menu"
+msgstr "Aktuelles Menü überschreiben"
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:186
+msgid "Partially created duplicate menu items could not be removed. Manual cleanup may be required."
+msgstr "Teilweise erstellte duplizierte Menüelemente konnten nicht entfernt werden. Möglicherweise ist eine manuelle Bereinigung erforderlich."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1216 assets/js/kodlo-menu-toolkit-admin.js:1293
+msgid "Redirect status"
+msgstr "Weiterleitungsstatus"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1786
+msgid "Replace current menu?"
+msgstr "Aktuelles Menü ersetzen?"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1790
+msgid "Replace menu"
+msgstr "Menü ersetzen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1569 includes/admin/class-kodlo-menu-toolkit-admin-screen.php:220
+msgid "Resolve"
+msgstr "Zuordnen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1232
+msgid "Resolve link"
+msgstr "Link auflösen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1228
+msgid "Resolve redirected link?"
+msgstr "Weitergeleiteten Link auflösen?"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1326
+msgid "Resolve redirected links"
+msgstr "Weitergeleitete Links auflösen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1321
+msgid "Resolve redirected links?"
+msgstr "Weitergeleitete Links auflösen?"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1158 assets/js/kodlo-menu-toolkit-admin.js:860
+msgid "Resolve Selected Items"
+msgstr "Ausgewählte Elemente zuordnen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1356
+msgid "Resolve was cancelled. %d menu item was not changed. You can run Resolve again."
+msgid_plural "Resolve was cancelled. %d menu items were not changed. You can run Resolve again."
+msgstr[0] "Die Zuordnung wurde abgebrochen. %d Menüelement wurde nicht geändert. Sie können „Zuordnen“ erneut ausführen."
+msgstr[1] "Die Zuordnung wurde abgebrochen. %d Menüelemente wurden nicht geändert. Sie können „Zuordnen“ erneut ausführen."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1246
+msgid "Resolve was cancelled. This menu item was not changed. You can run Resolve again."
+msgstr "Die Zuordnung wurde abgebrochen. Dieses Menüelement wurde nicht geändert. Sie können „Zuordnen“ erneut ausführen."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1223
+msgid "Resolving will replace the Custom Link URL with the canonical permalink and bind this menu item to the matching WordPress object."
+msgstr "Beim Auflösen wird die URL des individuellen Links durch den kanonischen Permalink ersetzt und dieser Menüeintrag mit dem passenden WordPress-Objekt verknüpft."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:423
+msgid "Result: %1$d resolved, %2$d Custom Link fallbacks, %3$d skipped, %4$d failed."
+msgstr "Ergebnis: %1$d zugeordnet, %2$d individuelle Link-Fallbacks, %3$d übersprungen, %4$d fehlgeschlagen."
+
+#: includes/portability/class-kodlo-menu-toolkit-migrator.php:36
+msgid "Schema version %d is not supported."
+msgstr "Schemaversion %d wird nicht unterstützt."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1688
+msgid "Select a saved menu to enable overwrite. Importing as a new menu is available now."
+msgstr "Wählen Sie ein gespeichertes Menü, um das Überschreiben zu aktivieren. Der Import als neues Menü ist bereits verfügbar."
+
+#: includes/security/class-kodlo-menu-toolkit-request-policy.php:85
+msgid "Select a valid menu and try again."
+msgstr "Wählen Sie ein gültiges Menü aus und versuchen Sie es erneut."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:75
+msgid "Select a valid target menu for overwrite."
+msgstr "Wählen Sie ein gültiges Zielmenü zum Überschreiben aus."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:971
+msgid "Select at least one real menu item first."
+msgstr "Wählen Sie zuerst mindestens ein echtes Menüelement aus."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1638
+msgid "Select File"
+msgstr "Datei auswählen"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:210
+msgid "sub item"
+msgstr "Unterelement"
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:152 includes/portability/class-kodlo-menu-toolkit-validator.php:162
+msgid "The %1$s.%2$s field is invalid."
+msgstr "Das Feld %1$s.%2$s ist ungültig."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:258
+msgid "The %1$s.%2$s field is too long."
+msgstr "Das Feld %1$s.%2$s ist zu lang."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:248
+msgid "The %1$s.%2$s field must be a string."
+msgstr "Das Feld %1$s.%2$s muss eine Zeichenfolge sein."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:229
+msgid "The %s field must be an object."
+msgstr "Das Feld %s muss ein Objekt sein."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:133
+msgid "The %s language code is invalid."
+msgstr "Der Sprachcode %s ist ungültig."
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:143
+msgid "The active menu editor walker is unavailable."
+msgstr "Der aktive Walker des Menüeditors ist nicht verfügbar."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1614
+msgid "The conversion could not be evaluated."
+msgstr "Die Konvertierung konnte nicht ausgewertet werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1007 assets/js/kodlo-menu-toolkit-admin.js:1032
+msgid "The conversion could not be prepared."
+msgstr "Die Konvertierung konnte nicht vorbereitet werden."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:169
+msgid "The conversion scope contains too many items."
+msgstr "Der Konvertierungsbereich enthält zu viele Elemente."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:154 includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:93
+msgid "The current menu items could not be loaded."
+msgstr "Die aktuellen Menüelemente konnten nicht geladen werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:563 assets/js/kodlo-menu-toolkit-admin.js:591 includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:211 includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:98
+msgid "The duplicate could not be created."
+msgstr "Das Duplikat konnte nicht erstellt werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:572
+msgid "The duplicate response did not contain menu items."
+msgstr "Die Duplikatantwort enthielt keine Menüelemente."
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:130 includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:158
+msgid "The duplicate was created but could not be rendered."
+msgstr "Das Duplikat wurde erstellt, konnte aber nicht dargestellt werden."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:140
+msgid "The export timestamp is invalid."
+msgstr "Der Exportzeitstempel ist ungültig."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:495
+msgid "The extensions field must be an object."
+msgstr "Das Feld extensions muss ein Objekt sein."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:341
+msgid "The file upload failed with error code %d."
+msgstr "Das Hochladen der Datei ist mit Fehlercode %d fehlgeschlagen."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1278
+msgid "The following links do not match directly, but their internal redirect destinations match WordPress objects. Confirm once to resolve all listed items."
+msgstr "Die folgenden Links stimmen nicht direkt überein, ihre internen Weiterleitungsziele entsprechen jedoch WordPress-Objekten. Bestätigen Sie einmal, um alle aufgeführten Elemente aufzulösen."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:285
+msgid "The import contains too many menu items."
+msgstr "Der Import enthält zu viele Menüelemente."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1816 assets/js/kodlo-menu-toolkit-admin.js:1819
+msgid "The import could not be applied."
+msgstr "Der Import konnte nicht angewendet werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1736 assets/js/kodlo-menu-toolkit-admin.js:1744 assets/js/kodlo-menu-toolkit-admin.js:1759
+msgid "The import file could not be validated."
+msgstr "Die Importdatei konnte nicht validiert werden."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:49
+msgid "The import file exceeds the allowed size."
+msgstr "Die Importdatei überschreitet die zulässige Größe."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:54
+msgid "The import file is not valid UTF-8."
+msgstr "Die Importdatei ist kein gültiges UTF-8."
+
+#: includes/portability/class-kodlo-menu-toolkit-import-token-store.php:80
+msgid "The import preview has expired. Preview the file again."
+msgstr "Die Importvorschau ist abgelaufen. Zeigen Sie die Dateivorschau erneut an."
+
+#: includes/portability/class-kodlo-menu-toolkit-import-token-store.php:65
+msgid "The import preview is missing or expired. Preview the file again."
+msgstr "Die Importvorschau fehlt oder ist abgelaufen. Zeigen Sie die Dateivorschau erneut an."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:125
+msgid "The imported menu name cannot be empty."
+msgstr "Der Name des importierten Menüs darf nicht leer sein."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:280
+msgid "The items field must be a JSON array."
+msgstr "Das Feld items muss ein JSON-Array sein."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:67
+msgid "The JSON document must contain one top-level object."
+msgstr "Das JSON-Dokument muss genau ein Objekt auf oberster Ebene enthalten."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:62
+msgid "The JSON file is malformed."
+msgstr "Die JSON-Datei ist fehlerhaft."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:109
+msgid "The JSON language differs from the target menu language. The target language will be preserved."
+msgstr "Die JSON-Sprache weicht von der Sprache des Zielmenüs ab. Die Zielsprache bleibt erhalten."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:98
+msgid "The JSON schema identifier is invalid."
+msgstr "Die JSON-Schemakennung ist ungültig."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:102
+msgid "The JSON schema version is invalid."
+msgstr "Die JSON-Schemaversion ist ungültig."
+
+#: includes/integration/class-kodlo-menu-toolkit-wpml-adapter.php:180
+msgid "The matched WordPress object belongs to a different WPML language than this menu. The item was skipped to prevent it from disappearing after Save Menu."
+msgstr "Das zugeordnete WordPress-Objekt gehört zu einer anderen WPML-Sprache als dieses Menü. Das Element wurde übersprungen, damit es nach dem Speichern des Menüs nicht verschwindet."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:957 assets/js/kodlo-menu-toolkit-admin.js:959 includes/menu/class-kodlo-menu-toolkit-menu-duplicator.php:190
+msgid "The menu could not be duplicated."
+msgstr "Das Menü konnte nicht dupliziert werden."
+
+#: includes/portability/class-kodlo-menu-toolkit-exporter.php:142
+msgid "The menu could not be encoded as JSON."
+msgstr "Das Menü konnte nicht als JSON codiert werden."
+
+#: includes/portability/class-kodlo-menu-toolkit-exporter.php:152
+msgid "The menu could not be represented as valid portable JSON: %s"
+msgstr "Das Menü konnte nicht als gültiges portables JSON dargestellt werden: %s"
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:178
+msgid "The menu hierarchy is invalid."
+msgstr "Die Menühierarchie ist ungültig."
+
+#: includes/portability/class-kodlo-menu-toolkit-exporter.php:61
+msgid "The menu items could not be read for export."
+msgstr "Die Menüelemente konnten für den Export nicht gelesen werden."
+
+#: includes/integration/class-kodlo-menu-toolkit-wpml-adapter.php:69 includes/integration/class-kodlo-menu-toolkit-wpml-adapter.php:76 includes/integration/class-kodlo-menu-toolkit-wpml-adapter.php:94 includes/portability/class-kodlo-menu-toolkit-importer.php:251
+msgid "The menu language could not be assigned."
+msgstr "Die Menüsprache konnte nicht zugewiesen werden."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:198
+msgid "The menu state could not be checked."
+msgstr "Der Menüzustand konnte nicht geprüft werden."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:225
+msgid "The menu was overwritten with %d item."
+msgid_plural "The menu was overwritten with %d items."
+msgstr[0] "Das Menü wurde mit %d Element überschrieben."
+msgstr[1] "Das Menü wurde mit %d Elementen überschrieben."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1598
+msgid "The redirect destination could not be checked."
+msgstr "Das Weiterleitungsziel konnte nicht geprüft werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1601
+msgid "The redirect destination does not match a WordPress object."
+msgstr "Das Weiterleitungsziel entspricht keinem WordPress-Objekt."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1600
+msgid "The redirect destination is not publicly available."
+msgstr "Das Weiterleitungsziel ist nicht öffentlich verfügbar."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1602
+msgid "The redirect destination matches more than one WordPress object."
+msgstr "Das Weiterleitungsziel entspricht mehr als einem WordPress-Objekt."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1595
+msgid "The redirect leaves this WordPress site and was not followed."
+msgstr "Die Weiterleitung verlässt diese WordPress-Website und wurde nicht verfolgt."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1599
+msgid "The redirect response did not provide a destination."
+msgstr "Die Weiterleitungsantwort enthält kein Ziel."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:113
+msgid "The replacement could not be completed. Restore the menu from the downloaded backup if needed."
+msgstr "Das Ersetzen konnte nicht abgeschlossen werden. Stellen Sie das Menü bei Bedarf aus dem heruntergeladenen Backup wieder her."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:292
+msgid "The request data is missing or too large."
+msgstr "Die Anfragedaten fehlen oder sind zu groß."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:300 includes/admin/class-kodlo-menu-toolkit-request-controller.php:309
+msgid "The request data is not valid JSON."
+msgstr "Die Anfragedaten sind kein gültiges JSON."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:179
+msgid "The requested conversion is invalid."
+msgstr "Die angeforderte Konvertierung ist ungültig."
+
+#: includes/portability/class-kodlo-menu-toolkit-importer.php:116
+msgid "The requested language is unavailable; %s will be used."
+msgstr "Die angeforderte Sprache ist nicht verfügbar; %s wird verwendet."
+
+#: includes/security/class-kodlo-menu-toolkit-request-policy.php:40 includes/security/class-kodlo-menu-toolkit-request-policy.php:68
+msgid "The security check failed. Refresh the page and try again."
+msgstr "Die Sicherheitsprüfung ist fehlgeschlagen. Laden Sie die Seite neu und versuchen Sie es erneut."
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:39
+msgid "The selected item subtree is invalid."
+msgstr "Der ausgewählte Teilbaum ist ungültig."
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:85
+msgid "The selected items are not one complete parent-first subtree."
+msgstr "Die ausgewählten Elemente bilden keinen vollständigen, mit dem übergeordneten Element beginnenden Teilbaum."
+
+#: includes/portability/class-kodlo-menu-toolkit-exporter.php:45
+msgid "The selected menu could not be exported."
+msgstr "Das ausgewählte Menü konnte nicht exportiert werden."
+
+#: includes/menu/class-kodlo-menu-toolkit-item-duplicator.php:53 includes/menu/class-kodlo-menu-toolkit-menu-duplicator.php:78
+msgid "The source menu items could not be read."
+msgstr "Die Elemente des Ausgangsmenüs konnten nicht gelesen werden."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-duplicator.php:44
+msgid "The source menu no longer exists."
+msgstr "Das Ausgangsmenü existiert nicht mehr."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:75
+msgid "The target menu changed after the import was checked. Start the import again."
+msgstr "Das Zielmenü wurde nach der Importprüfung geändert. Starten Sie den Import erneut."
+
+#: includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:139 includes/menu/class-kodlo-menu-toolkit-menu-replacer.php:56
+msgid "The target menu no longer exists."
+msgstr "Das Zielmenü existiert nicht mehr."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:330 includes/admin/class-kodlo-menu-toolkit-request-controller.php:355
+msgid "The upload must be a non-empty JSON file within the allowed size."
+msgstr "Der Upload muss eine nicht leere JSON-Datei innerhalb der zulässigen Größe sein."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:379
+msgid "The uploaded file contents do not look like JSON text."
+msgstr "Der Inhalt der hochgeladenen Datei sieht nicht wie JSON-Text aus."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:365
+msgid "The uploaded file type is not allowed for JSON import."
+msgstr "Der hochgeladene Dateityp ist für den JSON-Import nicht zulässig."
+
+#: includes/admin/class-kodlo-menu-toolkit-request-controller.php:388
+msgid "The uploaded JSON file could not be read."
+msgstr "Die hochgeladene JSON-Datei konnte nicht gelesen werden."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1596
+msgid "The URL contains a redirect loop."
+msgstr "Die URL enthält eine Weiterleitungsschleife."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1612
+msgid "The URL has a meaningful query or fragment and was not converted."
+msgstr "Die URL enthält eine relevante Abfrage oder ein Fragment und wurde nicht konvertiert."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1597
+msgid "The URL redirects too many times."
+msgstr "Die URL wird zu oft weitergeleitet."
+
+#: includes/portability/class-kodlo-menu-toolkit-import-token-store.php:41
+msgid "The validated import preview could not be stored."
+msgstr "Die validierte Importvorschau konnte nicht gespeichert werden."
+
+#: includes/integration/class-kodlo-menu-toolkit-wpml-adapter.php:173
+msgid "The WPML language of the matched WordPress object could not be verified. The item was skipped to prevent it from disappearing after Save Menu."
+msgstr "Die WPML-Sprache des zugeordneten WordPress-Objekts konnte nicht geprüft werden. Das Element wurde übersprungen, damit es nach dem Speichern des Menüs nicht verschwindet."
+
+#: includes/integration/class-kodlo-menu-toolkit-wpml-adapter.php:165
+msgid "The WPML language of this menu could not be verified. The item was skipped to prevent it from disappearing after Save Menu."
+msgstr "Die WPML-Sprache dieses Menüs konnte nicht geprüft werden. Das Element wurde übersprungen, damit es nach dem Speichern des Menüs nicht verschwindet."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1212
+msgid "This Custom Link does not directly match a WordPress object, but its redirect destination does."
+msgstr "Dieser individuelle Link stimmt nicht direkt mit einem WordPress-Objekt überein, sein Weiterleitungsziel jedoch schon."
+
+#: includes/portability/class-kodlo-menu-toolkit-import-token-store.php:72
+msgid "This import preview belongs to another user."
+msgstr "Diese Importvorschau gehört zu einem anderen Benutzer."
+
+#: includes/portability/class-kodlo-menu-toolkit-import-token-store.php:99
+msgid "This import preview is already being applied."
+msgstr "Diese Importvorschau wird bereits angewendet."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1242 assets/js/kodlo-menu-toolkit-admin.js:1342
+msgid "This item changed before the redirected link was confirmed."
+msgstr "Dieser Eintrag wurde geändert, bevor der weitergeleitete Link bestätigt wurde."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1255
+msgid "This item changed during the action and was not converted."
+msgstr "Dieses Element wurde während der Aktion geändert und deshalb nicht konvertiert."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1608
+msgid "This item is not applicable to that conversion."
+msgstr "Dieses Element ist für diese Konvertierung nicht geeignet."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1613
+msgid "This item type is not supported for conversion."
+msgstr "Dieser Elementtyp wird für die Konvertierung nicht unterstützt."
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1616
+msgid "This item was left unchanged."
+msgstr "Dieses Element wurde nicht geändert."
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:238
+msgid "Unexpected %1$s field: %2$s"
+msgstr "Unerwartetes Feld im Objekt %1$s: %2$s"
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:92
+msgid "Unexpected top-level field: %s"
+msgstr "Unerwartetes Feld auf oberster Ebene: %s"
+
+#: includes/portability/class-kodlo-menu-toolkit-validator.php:549
+msgid "Unknown extension data will be ignored: %s"
+msgstr "Unbekannte Erweiterungsdaten werden ignoriert: %s"
+
+#: assets/js/kodlo-menu-toolkit-admin.js:1533
+msgid "URL"
+msgstr "URL"
+
+#: includes/admin/class-kodlo-menu-toolkit-admin-screen.php:81
+msgid "View details"
+msgstr "Details anzeigen"
+
+#: includes/security/class-kodlo-menu-toolkit-request-policy.php:30 includes/security/class-kodlo-menu-toolkit-request-policy.php:58
+msgid "You are not allowed to edit navigation menus."
+msgstr "Sie dürfen Navigationsmenüs nicht bearbeiten."
