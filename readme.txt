@@ -1,6 +1,6 @@
 === Kodlo Menu Toolkit ===
 Contributors: kodlo, imaginary222
-Donate link: https://kodlo.dev/
+Donate link: https://github.com/Kodlo-dev/kodlo-menu-toolkit#donations
 Tags: menus, navigation, duplicate, import, export
 Requires at least: 6.6
 Tested up to: 7.1
@@ -78,6 +78,16 @@ Kodlo Menu Toolkit loads only on the classic menu administration screen. WPML re
 ### Deactivation and Uninstall
 
 Deactivation stops the administration tools without changing saved menus. Deleting the plugin through the WordPress Plugins screen removes plugin-owned temporary data. WordPress navigation menus and their normal menu items remain intact.
+
+= Donations =
+
+Use the address for the asset and network listed below.
+
+* **USDT (TRC20)** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
+* **USDC (Solana)** `H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV`
+* **BTC (Bitcoin)** `14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm`
+* **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
+* **ETH (Ethereum)** `0xaa7d6941200262354ea3eb286f8252f646f8e3af`
 
 == Installation ==
 
