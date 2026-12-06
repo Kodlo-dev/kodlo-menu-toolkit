@@ -49,6 +49,16 @@ Use [GitHub Issues](https://github.com/Kodlo-dev/kodlo-menu-toolkit/issues) for 
 
 Report suspected vulnerabilities privately through the contact option on [Kodlo.dev](https://kodlo.dev/). Include the affected version and reproduction steps with sensitive data removed.
 
+## Donations
+
+- **USDT (TRON (TRC20))** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
+- **USDC (Solana)** `H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV`
+- **BTC (Bitcoin)** `14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm`
+- **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
+- **ETH (Ethereum)** `0xaa7d6941200262354ea3eb286f8252f646f8e3af`
+
+Use the network listed for each asset.
+
 ## License
 
 GPL-2.0-or-later.
