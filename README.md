@@ -19,9 +19,11 @@ WordPress 6.6 or later, PHP 7.4 or later, and access to the classic Appearance �
 
 ## Installation
 
-1. Download the plugin from GitHub, place the `kodlo-menu-toolkit` directory in `wp-content/plugins/`, and activate it.
-2. Open **Appearance → Menus** and choose a classic navigation menu.
-3. Use the insertion marker, per-item actions, Bulk Select, or the menu actions at the bottom of the editor. Select **Save Menu** to commit staged item changes.
+1. On the repository page, select **Code → Download ZIP** and extract the archive.
+2. Rename the extracted folder to `kodlo-menu-toolkit`. Upload that folder to `wp-content/plugins/` so `kodlo-menu-toolkit.php` sits directly inside it.
+3. In WordPress, go to **Plugins → Installed Plugins** and activate **Kodlo Menu Toolkit**.
+4. Open **Appearance → Menus** and choose a classic navigation menu.
+5. Use the insertion marker, per-item actions, Bulk Select, or the menu actions at the bottom of the editor. Select **Save Menu** to commit staged item changes.
 
 ## Frequently asked questions
 
